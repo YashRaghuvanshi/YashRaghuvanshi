@@ -19,44 +19,42 @@ I enjoy building systems from the ground up, particularly custom processor archi
 
 ## Technical Skills & Tools
 
-### Hardware Description & Design
-<p>
-  <img src="https://img.shields.io/badge/Verilog-00599C?style=for-the-badge&logo=verilog&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SystemVerilog-00429C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RTL_Design-167D9A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Digital_Logic-264653?style=for-the-badge"/>
-</p>
-
-### Simulation & Circuit Design
-<p>
-  <img src="https://img.shields.io/badge/Vivado-E01F27?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/XSim-00599C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge"/>
-</p>
-
-### Programming & Analysis
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-</p>
-
----
+<table>
+  <tr>
+    <td><b>HDL & Design</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Verilog-00599C?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/SystemVerilog-00429C?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/RTL_Design-167D9A?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Digital_Logic-264653?style=for-the-badge"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Simulation & Circuit Design</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vivado-E01F27?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/XSim-00599C?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/LTspice-8A2BE2?style=for-the-badge"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Programming & Analysis</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+    </td>
+  </tr>
+</table>
 
 ## Currently Learning
 
-- CMOS Digital Integrated Circuits
-- Microprocessor Architecture
-- Computer Architecture and Pipelining
-- Hazard Detection, Forwarding and Stalling
-- Advanced RTL Design and Verification
-
----
+CMOS Digital Circuits · Microprocessor Architecture · Computer Architecture · Pipelining · Hazard Handling · Advanced RTL Verification
 
 ## Future Exploration
 
-Looking to explore GPU Architecture, Hardware Acceleration and Domain-Specific Architectures, with a long-term interest in SoC and ASIC design.
+GPU Architecture · Hardware Acceleration · Domain-Specific Architectures · SoC · ASIC Design
 
 ## Connect With Me
 
